@@ -1,5 +1,5 @@
 
-# ¡Hola! Soy Álvaro Ferrer 👋
+# ¡Hola! Soy Álvaro Ferrer 🤙
 
 ### Junior Full Stack Developer | PHP · Laravel · JavaScript · MySQL
 
